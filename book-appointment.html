@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Book Appointment - CHEIKO</title>
+    <link rel="stylesheet" href="patient-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="header-content">
+            <div class="header-title">
+                <h1>Book Appointment</h1>
+                <p>Schedule your visit</p>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="window.location.href='dashboard-patient-mobile.html'" title="Back">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <form id="bookingForm" class="booking-form">
+            <!-- Department Selection -->
+            <div class="form-section">
+                <h3><i class="fas fa-building"></i> Department</h3>
+                <div class="form-group">
+                    <label for="department">Select Department</label>
+                    <select id="department" name="department" required>
+                        <option value="">Choose a department</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="Dental">Dental</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Doctor Selection -->
+            <div class="form-section">
+                <h3><i class="fas fa-user-md"></i> Doctor</h3>
+                <div class="form-group">
+                    <label for="doctor">Select Doctor</label>
+                    <select id="doctor" name="doctor" required>
+                        <option value="">Select Department First</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Date Selection -->
+            <div class="form-section">
+                <h3><i class="fas fa-calendar"></i> Date</h3>
+                <div class="form-group">
+                    <label for="appointmentDate">Select Date</label>
+                    <input type="date" id="appointmentDate" name="appointmentDate" required>
+                </div>
+            </div>
+
+            <!-- Time Selection -->
+            <div class="form-section">
+                <h3><i class="fas fa-clock"></i> Time</h3>
+                <div class="form-group">
+                    <label for="appointmentTime">Select Time</label>
+                    <select id="appointmentTime" name="appointmentTime" required>
+                        <option value="">Choose a time</option>
+                        <option value="09:00 AM">09:00 AM</option>
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="10:30 AM">10:30 AM</option>
+                        <option value="11:00 AM">11:00 AM</option>
+                        <option value="02:00 PM">02:00 PM</option>
+                        <option value="03:00 PM">03:00 PM</option>
+                        <option value="04:00 PM">04:00 PM</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn-primary">
+                <i class="fas fa-check"></i> Confirm Appointment
+            </button>
+        </form>
+    </div>
+
+    <script src="patient-script.js"></script>
+</body>
+
+</html>
+

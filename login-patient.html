@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Patient Portal - CHEIKO</title>
+    <link rel="stylesheet" href="patient-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <i class="fas fa-heart-pulse"></i>
+                <h1>CHEIKO</h1>
+                <p>Patient Portal</p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="patientLoginForm" class="login-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="patient@cheiko.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+
+            <!-- Demo Account -->
+            <div class="demo-accounts">
+                <p class="demo-label">Demo Account:</p>
+                <button type="button" class="btn-secondary" onclick="fillDemo('patient@cheiko.com', 'patient123')">
+                    Use Patient Account
+                </button>
+            </div>
+
+            <!-- Register Link -->
+            <div class="register-section">
+                <p>Don't have an account?</p>
+                <button type="button" class="btn-secondary" onclick="showRegister()">Register Now</button>
+            </div>
+
+            <!-- Register Form (Hidden by default) -->
+            <form id="patientRegisterForm" class="login-form" style="display: none;">
+                <div class="form-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" name="name" placeholder="Ahmed Hassan" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" name="email" placeholder="ahmed@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" name="password" placeholder="Create password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPhone">Phone Number</label>
+                    <input type="tel" id="regPhone" name="phone" placeholder="+253 77 12 34 56" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Register</button>
+                <button type="button" class="btn-secondary" onclick="showLogin()" style="margin-top: 0.5rem;">Back to Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="patient-script.js"></script>
+    <script>
+        function fillDemo(email, password) {
+            document.getElementById('email').value = email;
+            document.getElementById('password').value = password;
+        }
+
+        function showRegister() {
+            document.getElementById('patientLoginForm').style.display = 'none';
+            document.querySelector('.register-section').style.display = 'none';
+            document.getElementById('patientRegisterForm').style.display = 'block';
+        }
+
+        function showLogin() {
+            document.getElementById('patientLoginForm').style.display = 'block';
+            document.querySelector('.register-section').style.display = 'block';
+            document.getElementById('patientRegisterForm').style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>
+

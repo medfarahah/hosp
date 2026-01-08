@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CHEIKO Medical Center</title>
+    <meta name="description"
+        content="Sign in to your account to access your medical records, appointments, and more.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heart-pulse"></i>
+                CHEIKO
+            </a>
+
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#doctors">Doctors</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="login.html" class="btn btn-outline">Login</a></li>
+                <li><a href="index.html#appointment" class="btn btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login" style="min-height: calc(100vh - 80px); display: flex; align-items: center; padding-top: 6rem;">
+        <div class="container">
+            <div class="login-content">
+                <div class="login-info">
+                    <h2>Welcome <span class="text-gradient">Back</span></h2>
+                    <p>Sign in to access your account and manage your appointments, medical records, and more.</p>
+                    
+                    <div style="margin-top: 2rem;">
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; align-items: center;">
+                            <i class="fas fa-shield-alt"
+                                style="background: rgba(14, 165, 233, 0.1); width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: var(--primary);"></i>
+                            <div>
+                                <h4 style="margin: 0; font-size: 1.1rem;">Secure Access</h4>
+                                <p style="margin: 0; color: var(--gray); font-size: 0.9rem;">Your data is protected with industry-standard encryption</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; align-items: center;">
+                            <i class="fas fa-user-circle"
+                                style="background: rgba(14, 165, 233, 0.1); width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: var(--primary);"></i>
+                            <div>
+                                <h4 style="margin: 0; font-size: 1.1rem;">Patient Portal</h4>
+                                <p style="margin: 0; color: var(--gray); font-size: 0.9rem;">Manage appointments and view medical records</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Demo Accounts -->
+                <div style="background: #f0f9ff; border: 2px solid #0ea5e9; border-radius: var(--radius-md); padding: 1.5rem; margin-bottom: 2rem;">
+                    <h4 style="color: var(--dark); margin-bottom: 1rem; font-size: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="fas fa-info-circle" style="color: var(--primary);"></i>
+                        Demo Accounts
+                    </h4>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="background: white; padding: 1rem; border-radius: var(--radius-sm); border-left: 4px solid var(--primary);">
+                            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                                <i class="fas fa-user-md" style="color: var(--primary);"></i>
+                                <strong style="color: var(--dark);">Doctor Account</strong>
+                            </div>
+                            <p style="margin: 0.25rem 0; font-size: 0.85rem; color: var(--gray);">Email: <code style="background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; cursor: pointer;" onclick="fillDemoAccount('doctor@cheiko.com', 'doctor123')">doctor@cheiko.com</code></p>
+                            <p style="margin: 0; font-size: 0.85rem; color: var(--gray);">Password: <code style="background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; cursor: pointer;" onclick="fillDemoAccount('doctor@cheiko.com', 'doctor123')">doctor123</code></p>
+                            <button type="button" onclick="fillDemoAccount('doctor@cheiko.com', 'doctor123')" style="margin-top: 0.5rem; padding: 0.4rem 0.8rem; background: var(--primary); color: white; border: none; border-radius: var(--radius-sm); cursor: pointer; font-size: 0.8rem; font-weight: 600;">
+                                Use This Account
+                            </button>
+                        </div>
+                        <div style="background: white; padding: 1rem; border-radius: var(--radius-sm); border-left: 4px solid var(--secondary);">
+                            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                                <i class="fas fa-user" style="color: var(--secondary);"></i>
+                                <strong style="color: var(--dark);">Patient Account</strong>
+                            </div>
+                            <p style="margin: 0.25rem 0; font-size: 0.85rem; color: var(--gray);">Email: <code style="background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; cursor: pointer;" onclick="fillDemoAccount('patient@cheiko.com', 'patient123')">patient@cheiko.com</code></p>
+                            <p style="margin: 0; font-size: 0.85rem; color: var(--gray);">Password: <code style="background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; cursor: pointer;" onclick="fillDemoAccount('patient@cheiko.com', 'patient123')">patient123</code></p>
+                            <button type="button" onclick="fillDemoAccount('patient@cheiko.com', 'patient123')" style="margin-top: 0.5rem; padding: 0.4rem 0.8rem; background: var(--secondary); color: white; border: none; border-radius: var(--radius-sm); cursor: pointer; font-size: 0.8rem; font-weight: 600;">
+                                Use This Account
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="login-form" id="loginForm">
+                    <h3 style="color: var(--dark); margin-bottom: 0.5rem; text-align: center;">Sign In</h3>
+                    <p style="text-align: center; color: var(--gray); margin-bottom: 2rem; font-size: 0.9rem;">Enter your credentials to continue</p>
+
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope" style="margin-right: 0.5rem; color: var(--primary);"></i>
+                            Email Address
+                        </label>
+                        <input type="email" id="email" class="form-control" placeholder="your.email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">
+                            <i class="fas fa-lock" style="margin-right: 0.5rem; color: var(--primary);"></i>
+                            Password
+                        </label>
+                        <input type="password" id="password" class="form-control" placeholder="Enter your password" required>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; cursor: pointer; margin: 0;">
+                            <input type="checkbox" style="margin-right: 0.5rem; cursor: pointer;">
+                            <span style="color: var(--gray);">Remember me</span>
+                        </label>
+                        <a href="#forgot-password" style="color: var(--primary); font-weight: 500;">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-bottom: 1rem;">
+                        <i class="fas fa-sign-in-alt" style="margin-right: 0.5rem;"></i>
+                        Sign In
+                    </button>
+
+                    <p style="text-align: center; color: var(--gray); font-size: 0.9rem; margin: 0;">
+                        Don't have an account? <a href="#register" style="color: var(--primary); font-weight: 600;">Sign Up</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script>
+        // Function to fill demo account credentials
+        function fillDemoAccount(email, password) {
+            document.getElementById('email').value = email;
+            document.getElementById('password').value = password;
+        }
+    </script>
+</body>
+
+</html>
+

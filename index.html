@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Plus - Advanced Medical Care</title>
+    <meta name="description"
+        content="Leading medical center providing premium healthcare services with modern facilities and expert doctors.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <i class="fas fa-heart-pulse"></i>
+                CHEIKO
+            </a>
+
+            <div style="display: none;">
+                <select id="languageSelector" onchange="changeLanguage(this.value)" style="padding: 0.5rem; border: 2px solid var(--primary); border-radius: var(--radius-sm); background: white; color: var(--primary); font-weight: 600; cursor: pointer; font-size: 0.9rem;">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="ar">🇸🇦 العربية</option>
+                </select>
+            </div>
+
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-translate="home">Home</a></li>
+                <li><a href="#services" data-translate="services">Services</a></li>
+                <li><a href="#doctors" data-translate="doctors">Doctors</a></li>
+                <li><a href="#contact" data-translate="contact">Contact</a></li>
+                <li><a href="login.html" class="btn btn-outline" data-translate="login">Login</a></li>
+                <li><a href="#appointment" class="btn btn-primary" data-translate="bookNow">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div>
+                <h1><span data-translate="heroTitle">Your Health, Our</span> <span class="text-gradient" data-translate="heroTitleHighlight">Top Priority</span></h1>
+                <p data-translate="heroDescription">Experience world-class healthcare with our team of expert specialists and state-of-the-art
+                    facilities. We are dedicated to providing the best medical care for you and your family.</p>
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-primary">
+                        <span data-translate="bookAppointment">Book Appointment</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-outline">
+                        <span data-translate="viewServices">View Services</span>
+                    </a>
+                </div>
+
+                <div style="margin-top: 3rem; display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <div>
+                        <h3 class="text-gradient" style="font-size: 2rem; margin-bottom: 0;">50+</h3>
+                        <p style="font-size: 0.875rem; margin: 0;" data-translate="specialists">Specialists</p>
+                    </div>
+                    <div>
+                        <h3 class="text-gradient" style="font-size: 2rem; margin-bottom: 0;">10k+</h3>
+                        <p style="font-size: 0.875rem; margin: 0;" data-translate="happyPatients">Happy Patients</p>
+                    </div>
+                    <div>
+                        <h3 class="text-gradient" style="font-size: 2rem; margin-bottom: 0;">24/7</h3>
+                        <p style="font-size: 0.875rem; margin: 0;" data-translate="emergency">Emergency</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Modern Hospital Building" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2><span data-translate="ourServices">Our</span> <span class="text-gradient" data-translate="services">Services</span></h2>
+                <p data-translate="servicesDescription">Comprehensive healthcare solutions tailored to your needs. We provide a wide range of medical
+                    services under one roof.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 data-translate="generalCheckup">General Checkup</h3>
+                    <p data-translate="generalCheckupDesc">Regular health checkups to monitor your overall well-being and detect any issues early.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 data-translate="cardiology">Cardiology</h3>
+                    <p data-translate="cardiologyDesc">Expert heart care including diagnosis, treatment and prevention of cardiovascular diseases.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 data-translate="neurology">Neurology</h3>
+                    <p data-translate="neurologyDesc">Specialized care for disorders of the nervous system, brain, and spinal cord.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3 data-translate="pediatrics">Pediatrics</h3>
+                    <p data-translate="pediatricsDesc">Compassionate healthcare for infants, children, and adolescents.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 data-translate="dentalCare">Dental Care</h3>
+                    <p data-translate="dentalCareDesc">Complete dental services from routine cleanings to complex oral surgeries.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 data-translate="ophthalmology">Ophthalmology</h3>
+                    <p data-translate="ophthalmologyDesc">Comprehensive eye care services and advanced vision correction treatments.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors">
+        <div class="container">
+            <div class="section-title">
+                <h2><span data-translate="meetSpecialists">Meet Our</span> <span class="text-gradient" data-translate="specialistsHighlight">Specialists</span></h2>
+                <p data-translate="doctorsDescription">Our team of highly qualified and experienced doctors is here to provide you with the best medical
+                    care.</p>
+            </div>
+
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Dr. Mohamed Ali" loading="lazy">
+                    </div>
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Cardiologist</span>
+                        <h3>Dr. Mohamed Ali</h3>
+                        <p>15+ <span data-translate="yearsExperience">years experience</span></p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Dr. Ahmed Mohamed" loading="lazy">
+                    </div>
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Neurologist</span>
+                        <h3>Dr. Ahmed Mohamed</h3>
+                        <p>12+ <span data-translate="yearsExperience">years experience</span></p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Dr. Fatima Ibrahim" loading="lazy">
+                    </div>
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Pediatrician</span>
+                        <h3>Dr. Fatima Ibrahim</h3>
+                        <p>10+ <span data-translate="yearsExperience">years experience</span></p>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Dr. Khalid Habib" loading="lazy">
+                    </div>
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Dentist</span>
+                        <h3>Dr. Khalid Habib</h3>
+                        <p>8+ <span data-translate="yearsExperience">years experience</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="features" style="background: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2><span data-translate="aboutCHEIKO">About</span> <span class="text-gradient">CHEIKO</span></h2>
+                <p data-translate="aboutDescription">Your trusted healthcare partner committed to providing exceptional medical care with compassion and
+                    excellence.</p>
+            </div>
+
+            <div style="display: grid; gap: 2rem; max-width: 900px; margin: 0 auto;">
+                <div
+                    style="background: var(--white); padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <div style="display: flex; align-items: start; gap: 1.5rem; flex-wrap: wrap;">
+                        <div style="flex: 1; min-width: 250px;">
+                            <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.5rem;" data-translate="ourMission">Our Mission</h3>
+                            <p style="color: var(--gray); line-height: 1.8;" data-translate="missionText">
+                                At CHEIKO Medical Center, we are dedicated to delivering world-class healthcare services
+                                that prioritize patient well-being, safety, and satisfaction. Our mission is to make
+                                quality healthcare accessible to everyone in our community.
+                            </p>
+                        </div>
+                        <div style="flex: 1; min-width: 250px;">
+                            <h3 style="color: var(--primary); margin-bottom: 1rem; font-size: 1.5rem;" data-translate="ourVision">Our Vision</h3>
+                            <p style="color: var(--gray); line-height: 1.8;" data-translate="visionText">
+                                To become the leading healthcare institution in the region, recognized for excellence
+                                in medical care, innovative treatments, and compassionate service. We strive to set new
+                                standards in healthcare delivery.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="background: var(--white); padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <h3 style="color: var(--dark); margin-bottom: 1.5rem; text-align: center; font-size: 1.5rem;" data-translate="whyChooseUs">Why
+                        Choose Us</h3>
+                    <div
+                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: var(--accent-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                <i class="fas fa-user-md" style="font-size: 1.5rem; color: var(--accent);"></i>
+                            </div>
+                            <h4 style="color: var(--dark); margin-bottom: 0.5rem;" data-translate="expertDoctors">Expert Doctors</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;" data-translate="expertDoctorsDesc">Board-certified specialists with years of
+                                experience</p>
+                        </div>
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: var(--accent-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                <i class="fas fa-hospital" style="font-size: 1.5rem; color: var(--accent);"></i>
+                            </div>
+                            <h4 style="color: var(--dark); margin-bottom: 0.5rem;" data-translate="modernFacilities">Modern Facilities</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;" data-translate="modernFacilitiesDesc">State-of-the-art equipment and technology
+                            </p>
+                        </div>
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: var(--accent-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                <i class="fas fa-clock" style="font-size: 1.5rem; color: var(--accent);"></i>
+                            </div>
+                            <h4 style="color: var(--dark); margin-bottom: 0.5rem;" data-translate="emergency247">24/7 Emergency</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;" data-translate="emergency247Desc">Round-the-clock emergency care services
+                            </p>
+                        </div>
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: var(--accent-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
+                                <i class="fas fa-heart" style="font-size: 1.5rem; color: var(--accent);"></i>
+                            </div>
+                            <h4 style="color: var(--dark); margin-bottom: 0.5rem;" data-translate="patientCentered">Patient-Centered</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;" data-translate="patientCenteredDesc">Compassionate care tailored to your needs
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section id="news" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2><span data-translate="latestNews">Latest</span> <span class="text-gradient" data-translate="news">News</span></h2>
+                <p data-translate="newsDescription">Stay updated with the latest healthcare news, medical breakthroughs, and health tips from CHEIKO
+                    Medical Center.</p>
+            </div>
+
+            <div class="features-grid" style="max-width: 1200px; margin: 0 auto;">
+                <article class="feature-card" style="cursor: pointer; transition: all 0.3s;">
+                    <div style="position: relative; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Health News"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md);">
+                        <span
+                            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary); color: white; padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;">
+                            Dec 20, 2024
+                        </span>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: var(--dark);" data-translate="newsCard1Title">New Cardiology Wing Opens</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem; line-height: 1.6;" data-translate="newsCard1Desc">
+                        We're excited to announce the opening of our new state-of-the-art cardiology wing,
+                        equipped with the latest cardiac care technology to serve our patients better.
+                    </p>
+                    <a href="#"
+                        style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        <span data-translate="readMore">Read More</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="feature-card" style="cursor: pointer; transition: all 0.3s;">
+                    <div style="position: relative; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Health Tips"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md);">
+                        <span
+                            style="position: absolute; top: 1rem; left: 1rem; background: var(--accent); color: white; padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;">
+                            Dec 15, 2024
+                        </span>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: var(--dark);" data-translate="newsCard2Title">Winter Health Tips</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem; line-height: 1.6;" data-translate="newsCard2Desc">
+                        As winter approaches, our medical team shares essential health tips to keep you and
+                        your family healthy during the colder months. Learn how to boost your immunity.
+                    </p>
+                    <a href="#"
+                        style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        <span data-translate="readMore">Read More</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="feature-card" style="cursor: pointer; transition: all 0.3s;">
+                    <div style="position: relative; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Medical Research"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md);">
+                        <span
+                            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary); color: white; padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;">
+                            Dec 10, 2024
+                        </span>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: var(--dark);" data-translate="newsCard3Title">Telemedicine Services Launch</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem; line-height: 1.6;" data-translate="newsCard3Desc">
+                        CHEIKO now offers telemedicine services, allowing patients to consult with doctors
+                        remotely from the comfort of their homes. Book your virtual appointment today.
+                    </p>
+                    <a href="#"
+                        style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        <span data-translate="readMore">Read More</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="feature-card" style="cursor: pointer; transition: all 0.3s;">
+                    <div style="position: relative; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Health Awareness"
+                            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md);">
+                        <span
+                            style="position: absolute; top: 1rem; left: 1rem; background: var(--accent); color: white; padding: 0.5rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;">
+                            Dec 5, 2024
+                        </span>
+                    </div>
+                    <h3 style="margin-bottom: 0.75rem; color: var(--dark);" data-translate="newsCard4Title">Free Health Screening Event</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem; line-height: 1.6;" data-translate="newsCard4Desc">
+                        Join us for our monthly free health screening event. Get your blood pressure,
+                        blood sugar, and BMI checked. No appointment needed. Open to all community members.
+                    </p>
+                    <a href="#"
+                        style="color: var(--primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        <span data-translate="readMore">Read More</span> <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment">
+        <div class="container appointment-content">
+            <div>
+                <h2><span data-translate="bookAppointmentTitle">Book an</span> <span style="color: #acfef0" data-translate="appointmentHighlight">Appointment</span></h2>
+                <p style="opacity: 0.9; margin-bottom: 2rem;" data-translate="appointmentDescription">Schedule your visit with our specialists easily online.
+                    We'll confirm your appointment within 24 hours.</p>
+
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1rem; align-items: center;">
+                        <i class="fas fa-phone-alt"
+                            style="background: rgba(255,255,255,0.2); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"></i>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8rem; opacity: 0.8;" data-translate="emergencyCall">Emergency Call</p>
+                            <p style="margin: 0; font-weight: 700; font-size: 1.2rem;">+253 27 51 38 07</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1rem; align-items: center;">
+                        <i class="fas fa-ambulance"
+                            style="background: rgba(255,255,255,0.2); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"></i>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8rem; opacity: 0.8;" data-translate="ambulance">Ambulance</p>
+                            <p style="margin: 0; font-weight: 700; font-size: 1.2rem;">ALLO 18</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; align-items: center;">
+                        <i class="fas fa-map-marker-alt"
+                            style="background: rgba(255,255,255,0.2); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%;"></i>
+                        <div>
+                            <p style="margin: 0; font-size: 0.8rem; opacity: 0.8;" data-translate="location">Location</p>
+                            <p style="margin: 0; font-weight: 700; font-size: 1.2rem;">
+                                G4X6+WVV,balbala,djibouti-ville
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="appointment-form" id="bookingForm">
+                <h3 style="color: var(--dark); margin-bottom: 1.5rem;" data-translate="bookAppointment">Book Appointment</h3>
+
+                <div class="form-group">
+                    <label for="name" data-translate="fullName">Full Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="Mohamed Farah" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" data-translate="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="+25377048482" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="department" data-translate="department">Department</label>
+                    <select id="department" class="form-control" required>
+                        <option value="">Select Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="dental">Dental</option>
+                        <option value="ent">ENT</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date" data-translate="preferredDate">Preferred Date</label>
+                    <input type="date" id="date" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    <span data-translate="confirmBooking">Confirm Booking</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 1.5rem;">
+                        <i class="fas fa-heart-pulse"></i>
+                        MediCare+
+                    </a>
+                    <p style="color: #94a3b8; line-height: 1.8;">Leading the way in medical excellence, trusted care. We
+                        are committed to providing patient-centered healthcare with excellence in quality, service, and
+                        access.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about" data-translate="about">About Us</a></li>
+                        <li><a href="#services" data-translate="ourServices">Our Services</a></li>
+                        <li><a href="#doctors" data-translate="findDoctor">Find a Doctor</a></li>
+                        <li><a href="#news" data-translate="latestNews">Latest News</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="legal">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy-policy.html" data-translate="privacyPolicy">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html" data-translate="termsOfService">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html" data-translate="cookiePolicy">Cookie Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-translate="contact">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope" style="margin-right: 8px;"></i> info@medicare.com</li>
+                        <li><i class="fas fa-phone" style="margin-right: 8px;"></i> +905063564784</li>
+                    </ul>
+
+                    <div style="margin-top: 1.5rem;">
+                        <label style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem; display: block;">Language / اللغة / Langue</label>
+                        <select id="languageSelectorFooter" onchange="changeLanguage(this.value)" style="padding: 0.5rem 0.75rem; border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius-sm); background: transparent; color: white; font-weight: 500; cursor: pointer; font-size: 0.9rem; font-family: inherit; width: 100%; transition: var(--transition);">
+                            <option value="en" style="background: var(--dark); color: white;">🇬🇧 English</option>
+                            <option value="fr" style="background: var(--dark); color: white;">🇫🇷 Français</option>
+                            <option value="ar" style="background: var(--dark); color: white;">🇸🇦 العربية</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                        <a href="#"
+                            style="background: rgba(255,255,255,0.1); width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: white;"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            style="background: rgba(255,255,255,0.1); width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: white;"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="#"
+                            style="background: rgba(255,255,255,0.1); width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: white;"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 MFA production. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="#appointment" class="fab" aria-label="Book Appointment">
+        <i class="fas fa-calendar-check"></i>
+    </a>
+
+    <!-- Emergency Call Button -->
+    <a href="tel:+25327513807" class="fab-emergency" aria-label="Emergency Call">
+        <i class="fas fa-phone-alt"></i>
+        <span class="emergency-text" data-translate="emergency">Emergency</span>
+    </a>
+
+    <!-- Ambulance Call Button -->
+    <a href="tel:18" class="fab-ambulance" aria-label="Ambulance Call">
+        <i class="fas fa-ambulance"></i>
+        <span class="ambulance-text">ALLO 18</span>
+    </a>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script src="translations.js"></script>
+</body>
+
+</html>

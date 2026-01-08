@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Appointment Details - CHEIKO</title>
+    <link rel="stylesheet" href="doctor-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="header-content">
+            <div class="header-title">
+                <h1>Patient Details</h1>
+                <p>Appointment Information</p>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="window.location.href='dashboard-doctor-mobile.html'" title="Back">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Patient Info Card -->
+        <div class="patient-detail-card">
+            <div class="patient-detail-header">
+                <div class="patient-avatar" id="patientInitials">AH</div>
+                <h2 id="patientName">Ahmed Hassan</h2>
+                <p>Patient ID: <span id="patientId">P001</span></p>
+            </div>
+
+            <div class="detail-section">
+                <h3>Personal Information</h3>
+                <div class="detail-item">
+                    <label>Age</label>
+                    <value id="patientAge">45 years</value>
+                </div>
+                <div class="detail-item">
+                    <label>Gender</label>
+                    <value id="patientGender">Male</value>
+                </div>
+                <div class="detail-item">
+                    <label>Phone</label>
+                    <value id="patientPhone">+253 77 12 34 56</value>
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <h3>Appointment Details</h3>
+                <div class="detail-item">
+                    <label>Date & Time</label>
+                    <value id="appointmentTime">09:00 - Today</value>
+                </div>
+                <div class="detail-item">
+                    <label>Reason</label>
+                    <value id="appointmentReason">Cardiac Checkup</value>
+                </div>
+                <div class="detail-item">
+                    <label>Status</label>
+                    <span class="status-badge status-upcoming" id="appointmentStatus">Upcoming</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Button -->
+        <button class="btn-primary" onclick="window.location.href='upload-result.html'">
+            <i class="fas fa-upload"></i> Upload Result
+        </button>
+    </div>
+
+    <script src="doctor-script.js"></script>
+</body>
+
+</html>
+

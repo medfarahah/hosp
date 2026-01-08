@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - CHEIKO Medical Center</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .dashboard {
+            padding: 6rem 0 2rem;
+            min-height: 100vh;
+            background: var(--light);
+        }
+
+        .dashboard-header {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .dashboard-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .dashboard-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        .dashboard-card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: var(--light);
+            border-radius: var(--radius-sm);
+            margin-bottom: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .dashboard-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .dashboard-cards {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <i class="fas fa-heart-pulse"></i>
+                CHEIKO
+            </a>
+
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#doctors">Doctors</a></li>
+                <li><a href="dashboard-doctor.html" class="btn btn-outline">Dashboard</a></li>
+                <li><a href="login.html" onclick="logout()" class="btn btn-primary">Logout</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <div>
+                    <h1 style="margin: 0; color: var(--dark);">Doctor Dashboard</h1>
+                    <p style="margin: 0.5rem 0 0; color: var(--gray);" id="doctorInfo">Welcome back!</p>
+                </div>
+                <div style="text-align: right;">
+                    <p style="margin: 0; color: var(--gray); font-size: 0.9rem;">Today</p>
+                    <p style="margin: 0.25rem 0 0; color: var(--dark); font-weight: 600;" id="currentDate"></p>
+                </div>
+            </div>
+
+            <div class="dashboard-cards">
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-calendar-check" style="color: var(--primary);"></i> Today's Appointments</h3>
+                    <div class="stat-item">
+                        <span>Total Appointments</span>
+                        <strong style="color: var(--primary); font-size: 1.5rem;">12</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Completed</span>
+                        <strong style="color: var(--success);">8</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Pending</span>
+                        <strong style="color: var(--warning);">4</strong>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-users" style="color: var(--secondary);"></i> Patients</h3>
+                    <div class="stat-item">
+                        <span>Total Patients</span>
+                        <strong style="color: var(--secondary); font-size: 1.5rem;">156</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>New This Month</span>
+                        <strong style="color: var(--primary);">23</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Follow-ups</span>
+                        <strong style="color: var(--warning);">15</strong>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3><i class="fas fa-clipboard-list" style="color: var(--accent);"></i> Medical Records</h3>
+                    <div class="stat-item">
+                        <span>Records Updated</span>
+                        <strong style="color: var(--accent); font-size: 1.5rem;">42</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Pending Reviews</span>
+                        <strong style="color: var(--warning);">7</strong>
+                    </div>
+                    <div class="stat-item">
+                        <span>Completed</span>
+                        <strong style="color: var(--success);">35</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <h3><i class="fas fa-clock" style="color: var(--primary);"></i> Upcoming Appointments</h3>
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="background: var(--light);">
+                                <th style="padding: 1rem; text-align: left; border-bottom: 2px solid #e2e8f0;">Time</th>
+                                <th style="padding: 1rem; text-align: left; border-bottom: 2px solid #e2e8f0;">Patient</th>
+                                <th style="padding: 1rem; text-align: left; border-bottom: 2px solid #e2e8f0;">Reason</th>
+                                <th style="padding: 1rem; text-align: left; border-bottom: 2px solid #e2e8f0;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">09:00 AM</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Ahmed Hassan</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Cardiac Checkup</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;"><span style="background: var(--success); color: white; padding: 0.25rem 0.75rem; border-radius: var(--radius-full); font-size: 0.85rem;">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">10:30 AM</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Fatima Ali</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Follow-up</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;"><span style="background: var(--warning); color: white; padding: 0.25rem 0.75rem; border-radius: var(--radius-full); font-size: 0.85rem;">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">02:00 PM</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Mohamed Ibrahim</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">Consultation</td>
+                                <td style="padding: 1rem; border-bottom: 1px solid #e2e8f0;"><span style="background: var(--warning); color: white; padding: 0.25rem 0.75rem; border-radius: var(--radius-full); font-size: 0.85rem;">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script>
+        // Check if user is logged in
+        const user = JSON.parse(sessionStorage.getItem('user') || 'null');
+        
+        if (!user || user.role !== 'doctor') {
+            window.location.href = 'login.html';
+        } else {
+            document.getElementById('doctorInfo').textContent = `Welcome, ${user.name} - ${user.specialty || 'Doctor'}`;
+        }
+
+        // Display current date
+        const date = new Date();
+        document.getElementById('currentDate').textContent = date.toLocaleDateString('en-US', { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+
+        // Logout function
+        function logout() {
+            sessionStorage.removeItem('user');
+        }
+    </script>
+</body>
+
+</html>
+

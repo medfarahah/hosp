@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Upload Result - CHEIKO</title>
+    <link rel="stylesheet" href="doctor-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="header-content">
+            <div class="header-title">
+                <h1>Upload Result</h1>
+                <p>Medical Report</p>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="window.location.href='appointment-detail.html'" title="Back">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <form id="uploadForm" class="upload-card">
+            <!-- File Upload Section -->
+            <div class="upload-section">
+                <label class="form-group">
+                    <h3 style="margin-bottom: 0.75rem; font-size: 1rem;">Upload File</h3>
+                    <div class="file-upload-area">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Tap to select file</p>
+                        <p style="font-size: 0.85rem;">PDF, JPG, PNG (Max 10MB)</p>
+                        <input type="file" id="resultFile" accept=".pdf,.jpg,.jpeg,.png" />
+                    </div>
+                    <div class="file-name" id="fileName" style="display: none;"></div>
+                </label>
+            </div>
+
+            <!-- Medical Note Section -->
+            <div class="form-group">
+                <label for="medicalNote">Medical Note</label>
+                <textarea 
+                    id="medicalNote" 
+                    name="medicalNote" 
+                    placeholder="Add a brief medical note or observation..."
+                ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn-primary">
+                <i class="fas fa-check"></i> Submit Result
+            </button>
+        </form>
+    </div>
+
+    <script src="doctor-script.js"></script>
+</body>
+
+</html>
+

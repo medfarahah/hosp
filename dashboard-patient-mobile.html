@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Patient Dashboard - CHEIKO</title>
+    <link rel="stylesheet" href="patient-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Bar -->
+    <div class="header-bar">
+        <div class="header-content">
+            <div class="header-title">
+                <h1 id="patientName">Patient Portal</h1>
+                <p>Welcome back!</p>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="logout()" title="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Greeting Card -->
+        <div class="greeting-card">
+            <h2 id="greeting">Good Morning, Patient!</h2>
+            <p>Manage your appointments and view your medical results</p>
+        </div>
+
+        <!-- Next Appointment -->
+        <div class="appointment-card" id="nextAppointment" style="margin-bottom: 1.5rem;">
+            <!-- Will be populated by JS -->
+        </div>
+
+        <!-- Action Cards -->
+        <div class="action-cards">
+            <div class="action-card" onclick="window.location.href='book-appointment.html'">
+                <div class="action-icon">
+                    <i class="fas fa-calendar-plus"></i>
+                </div>
+                <div class="action-content">
+                    <h3>Book Appointment</h3>
+                    <p>Schedule a visit with a doctor</p>
+                </div>
+                <i class="fas fa-chevron-right" style="color: var(--text-gray);"></i>
+            </div>
+
+            <div class="action-card" onclick="window.location.href='appointments-list.html'">
+                <div class="action-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="action-content">
+                    <h3>My Appointments</h3>
+                    <p>View all your appointments</p>
+                </div>
+                <i class="fas fa-chevron-right" style="color: var(--text-gray);"></i>
+            </div>
+
+            <div class="action-card" onclick="window.location.href='medical-results.html'">
+                <div class="action-icon">
+                    <i class="fas fa-file-medical"></i>
+                </div>
+                <div class="action-content">
+                    <h3>Medical Results</h3>
+                    <p>View and download your results</p>
+                </div>
+                <i class="fas fa-chevron-right" style="color: var(--text-gray);"></i>
+            </div>
+        </div>
+    </div>
+
+    <script src="patient-script.js"></script>
+    <script>
+        function logout() {
+            sessionStorage.clear();
+            window.location.href = 'login-patient.html';
+        }
+    </script>
+</body>
+
+</html>
+
